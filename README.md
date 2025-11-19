@@ -1,21 +1,34 @@
-# Telco Customer Churn Prediction — XGBoost + LightGBM + SHAP Explainability
+#  Telco Customer Churn Prediction  
+### XGBoost + LightGBM + SHAP Explainability (End-to-End ML Project)
 
-This project builds two machine learning classification models (XGBoost and LightGBM) to predict **customer churn** using the popular *Telco Customer Churn* dataset.  
-It also provides **global and local explainability** using SHAP (SHapley Additive exPlanations).
+This project predicts **customer churn** using the IBM *Telco Customer Churn* dataset.  
+It includes **two ML models (XGBoost & LightGBM)** and full **SHAP explainability** to understand *why* customers churn.
 
-
-
-##  Features
-✔ XGBoost Model  
-✔ LightGBM Model  
-✔ SHAP Global Explanations  
-✔ SHAP Local Explanations  
-✔ Model Comparison (AUC, Accuracy, Precision, Recall)  
-✔ Clean, reproducible project structure  
+The project is created for learning, deployment, and industry-grade ML workflows.
 
 
 
-##  Project Structure
+#  Key Features
+
+### ✔ Machine Learning Models
+- **XGBoost Classifier**
+- **LightGBM Classifier**
+
+### ✔ Explainability (SHAP)
+- Global explanation: SHAP Summary Plot
+- Feature importance (mean absolute SHAP values)
+- Model comparison
+
+### ✔ Clean & Reproducible ML Pipeline
+- Training scripts  
+- SHAP scripts  
+- Model comparison  
+- Notebook for EDA + analysis  
+
+
+
+#  Project Structure
+
 telco-churn-project/
 ├─ data/
 │ └─ WA_Fn-UseC_-Telco-Customer-Churn.csv
@@ -28,33 +41,46 @@ telco-churn-project/
 │ └─ model_compare.py
 ├─ outputs/
 │ ├─ model/
+│ │ ├─ xgboost_model.pkl
+│ │ ├─ lightgbm_model.pkl
+│ │ ├─ xgboost_metrics.txt
+│ │ └─ lightgbm_metrics.txt
 │ └─ figures/
+│ ├─ xgboost_shap_summary.png
+│ └─ lightgbm_shap_summary.png
 ├─ notebooks/
 │ └─ churn_analysis.ipynb
 ├─ requirements.txt
-├─ README.md
-└─ .gitignore
+└─ README.md
 
 
 
 
-##  Dataset
-Dataset: **Telco Customer Churn (IBM Sample Dataset)**  
-Rows: 7043  
-Columns: 21  
-Target: `Churn` (Yes/No)
+#  Dataset
+
+**IBM Telco Customer Churn Dataset**  
+- Rows: **7043**  
+- Columns: **21**  
+- Target: **Churn (Yes/No)**  
+
+This dataset includes:  
+- customer demographics  
+- subscription details  
+- billing/payment behavior  
+- value-added services  
 
 
 
-##  Installation
+#  Installation & Setup
 
-### 1. Create virtual environment
+###  Create Virtual Environment
 
 python -m venv venv
 venv\Scripts\activate # Windows
 
 
-### 2. Install dependencies
+
+###  Install Dependencies
 
 
 pip install -r requirements.txt
@@ -62,13 +88,12 @@ pip install -r requirements.txt
 
 
 
-##  Train Models
+#  Model Training
 
 ### Train XGBoost
 
 
 python -m src.train_xgboost
-
 
 
 ### Train LightGBM
@@ -77,83 +102,120 @@ python -m src.train_xgboost
 python -m src.train_lightgbm
 
 
-
-
-Models are saved to:
+Models will be saved in:
 
 
 outputs/model/
 
 
 
-##  Model Comparison
 
+#  Model Evaluation & Comparison
+
+Compare metrics:
 
 
 python -m src.model_compare
 
 
+Metrics include:
+- Accuracy
+- AUC
+- Precision
+- Recall
 
 
-##  SHAP Explainability
 
-### XGBoost SHAP
+# 🔍 Explainability (SHAP)
+
+### Generate XGBoost SHAP Summary
 
 
 python -m src.explain_xgboost
 
 
-### LightGBM SHAP
+### Generate LightGBM SHAP Summary
 
 
 python -m src.explain_lightgbm
 
 
-Plots saved at:
+SHAP plots are saved in:
+
 
 outputs/figures/
 
 
 
-##  Business Insights (Based on SHAP)
 
-###  Top factors increasing churn:
-- Month-to-month contract  
-- No internet security  
-- High monthly charges  
-- Electronic check payment method  
-- Fiber optic internet  
+#  Business Insights (Derived from SHAP)
 
-###  Top factors reducing churn:
-- Long tenure  
-- Two-year contract  
-- Automatic bank / credit card payment  
-- Tech support enabled  
-- Lower monthly charges  
+###  Top Factors Increasing Churn
+1. **Month-to-Month Contract**
+2. **High Monthly Charges**
+3. **Electronic Check Payment**
+4. **No Internet Security**
+5. **Fiber Optic Internet**
 
-###  Recommendations
-1. **Convert high-risk customers to longer-term contracts**  
-   Offer incentives to switch from month-to-month plans.
-
-2. **Bundle security/tech support services**  
-   Customers without add-ons churn more.
-
-3. **Run targeted discounts for high bill customers**  
-   Reduce monthly charges for those in the top quartile.
+###  Top Factors Reducing Churn
+1. **Long Tenure**
+2. **Two-Year Contracts**
+3. **Credit Card / Bank Auto Pay**
+4. **Tech Support Enabled**
+5. **Lower Monthly Charges**
 
 
 
-##  Notebook
+#  Business Recommendations
+
+###  Convert Customers to Long-Term Contracts  
+Month-to-month customers are the most likely to churn.  
+→ Offer discounts for upgrading to 1-year and 2-year contracts.
+
+###  Bundle Security & Tech Support Add-Ons  
+Customers without these add-ons show higher churn risk.  
+→ Provide bundle discounts for security + tech support.
+
+###  Reduce High-Bill Churn  
+High monthly charges strongly correlate with churn.  
+→ Create loyalty or retention discounts for high-value customers.
+
+
+
+#  Notebook (EDA + Analysis)
+Open:
+
 
 notebooks/churn_analysis.ipynb
 
-Includes:  
-EDA → Preprocessing → Model Training → SHAP → Business Insights
+
+Includes:
+- Exploratory Data Analysis  
+- Preprocessing  
+- Model Training  
+- SHAP  
+- Insights  
 
 
 
-##  Author
+#  Tools & Technologies
+
+- Python 3  
+- XGBoost  
+- LightGBM  
+- SHAP  
+- Scikit-Learn  
+- Pandas  
+- Matplotlib/Seaborn  
+
+
+
+#  Author
 Infant Mychiline Priya R
 
+---
+
+#  Acknowledgements
+Dataset source: IBM Sample Data (Telco Customer Churn)
 
 
