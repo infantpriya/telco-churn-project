@@ -209,6 +209,26 @@ Includes:
 - Matplotlib/Seaborn  
 
 
+# Power BI Dashboard
+
+A two-page interactive dashboard built using Microsoft Power BI Desktop to explore customer churn patterns.
+
+### Dashboard Features
+- Total customers, churned customers, and overall churn rate.
+- Churn analysis by contract type, internet service, payment method, and senior citizen status.
+- Customer service analysis by tech support and online security.
+
+### Key Metrics
+- Total Customers: 7,043
+- Churned Customers: 1,869
+- Overall Churn Rate: 26.54%
+
+### Dashboard Files and Screenshots
+
+[View Power BI Dashboard, Screenshots and Project Documentation](powerbi-dashboard/README.md)
+
+[Download the Power BI Report](powerbi-dashboard/Telco_Customer_Churn_Dashboard.pbix)
+
 
 #  Author
 Infant Mychiline Priya R
