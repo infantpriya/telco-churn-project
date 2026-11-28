@@ -2,9 +2,9 @@
 ### XGBoost + LightGBM + SHAP Explainability (End-to-End ML Project)
 
 This project predicts **customer churn** using the IBM *Telco Customer Churn* dataset.  
-It includes **two ML models (XGBoost & LightGBM)** and full **SHAP explainability** to understand *why* customers churn.
+It includes **two ML models (XGBoost & LightGBM)** and **SHAP-based model explainability** to understand *why* customers churn.
 
-The project is created for learning, deployment, and industry-grade ML workflows.
+The project is created for learning, deployment, and reproducible machine-learning workflow.
 
 
 
