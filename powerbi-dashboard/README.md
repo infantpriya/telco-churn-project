@@ -38,3 +38,15 @@ The dashboard provides a descriptive view of customer churn patterns across cont
 
 ## Data Note
 This project uses the IBM Telco Customer Churn sample dataset. The dashboard presents descriptive analysis and does not claim measured business improvements or actual customer retention outcomes.
+## Dashboard Preview
+
+### Churn Overview
+![Churn Overview](churn-overview.png)
+
+### Customer Churn Analysis
+![Customer Churn Analysis](customer-churn-analysis.png)
+
+## Files
+- `Telco_Customer_Churn_Dashboard.pbix` – Power BI report file.
+- `churn-overview.png` – Overview page screenshot.
+- `customer-churn-analysis.png` – Customer analysis page screenshot.
