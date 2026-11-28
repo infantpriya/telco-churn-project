@@ -4,8 +4,7 @@
 This project predicts **customer churn** using the IBM *Telco Customer Churn* dataset.  
 It includes **two ML models (XGBoost & LightGBM)** and **SHAP-based model explainability** to understand *why* customers churn.
 
-The project is created for learning, deployment, and reproducible machine-learning workflow.
-
+This project was developed for learning and to demonstrate a reproducible machine-learning workflow.
 
 
 #  Key Features
